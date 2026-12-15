@@ -3,7 +3,7 @@ title: "robot arm"
 github: "https://github.com/Levy1452/robot-arm-"
 description: "a custome robot arm that i will contorol with an xbox controller i will use an esp32 as the microcontroller i will also use 3 servis and dc motors i will also make it so that you can switch out the hand peice im designing it in tinkercad"
 created_at: "2026-12-04"
-total_time: "27h"
+total_time: "28h"
 ---
 
 # December 7, 2026: desinig ,building,problam solving
@@ -36,3 +36,15 @@ p.s. now that im seing it in cad i think i will change the side the servo is on 
 ![](https://fabricate.hackclub-assets.com/d4426deff9269fa621dbfe7a3034048d21d6de83012f4b30bc54374a0220ead9/image-png/Screenshot%202026-12-15%2002.03.12.png)
 
 **Total time spent: 3h**
+
+# December 15, 2026: changed the orientaton of the middle joint
+<!-- fabricate:entry 6370 -->
+
+all i did was change the middle joint to the other side so that its no longer stagerd but its like uniform with the base 
+
+i now just need to figure out the electrics/programing and keep in mind i have never used an esp32 and just barley used an arduino uno
+
+![](https://fabricate.hackclub-assets.com/ad79fecdd2b0ea825bad92b56b65bd4023fff2c3b60d6a3c86380fdc43b7b30a/image-png/Screenshot%202026-12-15%2012.00.39.png)
+![](https://fabricate.hackclub-assets.com/449f3bcae34b4790ad1fa32fe7a6f8b871885a7f19df6f12f5c55cd9d7ad0452/image-png/Screenshot%202026-12-15%2012.00.05.png)
+
+**Total time spent: 1h**
